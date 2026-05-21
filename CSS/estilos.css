@@ -1,0 +1,317 @@
+:root{
+    --rosa: #FC5CFF;
+    --rosita: #feacff;
+    --blanco: #FFFBFF;
+    --naranja: #eeb933;
+}
+
+body{
+    margin: 0;
+    font-family: "roboto", sans-serif ;
+    color: white;
+    background-color: var(--rosita);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+section{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0% 0%;
+}
+
+.encabezado{
+    width: 100%;
+    background-color: var(--naranja);
+    height: 60px;
+    padding: 5px 0%; /* El primero indica arriba y abajo el segundo a los lados */
+    display: flex;
+    align-items: center;
+}
+
+nav {
+    width: 100%;
+    background-color: var(--rosa);
+    padding: 10px 20px;
+    position: fixed; /* Mantiene la barra arriba */
+    top: 0;
+    left: 0;
+    box-sizing: border-box; /* Asegura el padding correcto */
+    color: white;
+    box-shadow: 0 2px 10px var(--rosita);
+}
+
+.barra-menu{
+    width: 100%;
+    background-color: var(--naranja);
+    display: inline;
+}
+
+
+.name{
+    font-size: 80pt;
+    text-align: center;
+}
+
+.Info{
+
+    background-image: url(https://plus.unsplash.com/premium_photo-1689518469262-6f9499412ef0?q=80&w=1145&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+}
+
+.avatar{
+    height: 200px;
+
+}
+
+.tarjeta{
+   
+    background-color: rgb(182, 73, 185);
+    width: 300px;
+    padding: 1cm;
+    border-radius: 15px ;
+    border: 5px solid black;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    
+}
+ .titulo-tarjeta{
+    font-size: 20pt;
+ }
+
+ .contenedor_tarjetas{
+    width: 100%;
+    background-color: rgb(255, 149, 239);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; 
+    margin-top: 20px;
+    gap: 20px;
+    min-height: 100vh;
+ }
+
+ .sobre-mi h2{
+     background-image: url(https://plus.unsplash.com/premium_photo-1689518469262-6f9499412ef0?q=80&w=1145&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    margin-top: 20px;
+    margin-bottom: 0px;   
+ }
+
+ .contenedor-menu{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+
+.logo{
+    color: white;
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+.boton-menu{
+    display: none;
+    font-weight: 700; 
+    color: white;
+    padding: 0.8rem;
+    background-color: #bce5ab;
+    border: none;
+    border-radius: 0.5rem ;
+    cursor: pointer; /* Cambia el cursor a la manito */
+    transition: all 0.3s ease 0s; /* Tiempo de cambio de hover */
+}
+
+/* Efecto hover (lo que sucede cuando se pasa el cursor sobre el elemento */
+.boton-menu:hover{
+    border: 5px solid white;
+}
+
+
+.nav-links {
+    list-style: none; /* Quita los puntos */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Espacio entre elementos */
+    transition: all 0.3s ease;
+}
+
+.nav-links a {
+    text-decoration: none; /* Quita subrayado */
+    color: white;
+    font-size: 18px;
+    padding: 5px 10px;
+    transition: all 0.2s;
+}
+
+.nav-links li:hover{
+    transform: scale(1.1); /* Aumenta el tamaño del texto*/
+}
+
+.nav-links a:hover {
+    color: var(--naranja);
+}
+
+.info p{
+    font-size: 20pt;
+}
+
+.info img{
+    width: 240px;
+}
+
+
+.contenedor-tarjetas{
+    width: 100%;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* Columnas fijas */
+    gap: 20px;
+    min-height: 100vh;
+}
+
+.tarjeta{
+    background-color:var(--rosita);
+    width: 380px;
+    padding: 1cm;
+    border-radius: 15px;
+    border: 1px solid var(--naranja);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.tarjeta img{
+    width: 336px;
+}
+
+
+.sobre-mi{
+     background-image: url(https://plus.unsplash.com/premium_photo-1689518469262-6f9499412ef0?q=80&w=1145&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+}
+
+.dos-columnas {
+    padding: 0% 20%;
+    column-count: 2; /* Divide en 2 columnas */
+    column-gap: 30px; /* Espacio entre columnas */
+    column-rule: 0px solid white; /* Línea divisoria opcional */
+    display: flex; /* Convierte el contenedor en flexbox */
+    align-items: flex-start; /* Alineación superior */
+}
+
+.columna{
+    flex: 1; /* Hace que cada columna ocupe el mismo ancho */
+    padding: 10px;
+}
+
+.divider-custom {
+  margin: 1.25rem 0 1.5rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.divider-custom .divider-custom-line {
+  width: 100%;
+  max-width: 7rem;
+  height: 0.25rem;
+  background-color: #2c3e50;
+  border-radius: 1rem;
+  border-color: #2c3e50;
+}
+.divider-custom .divider-custom-line:first-child {
+  margin-right: 1rem;
+}
+.divider-custom .divider-custom-line:last-child {
+  margin-left: 1rem;
+}
+.divider-custom .divider-custom-icon {
+  color: #2c3e50;
+  font-size: 2rem;
+}
+.divider-custom.divider-light .divider-custom-line {
+  background-color: #fff;
+}
+.divider-custom.divider-light .divider-custom-icon {
+  color: #fff;
+}
+
+.contenedor-formulario{
+    background-color: var(--naranja);
+    width: 50%;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+#formulario{
+    display: flex;
+    flex-direction: column;
+}
+
+#formulario label{
+    margin-top: 10px;
+}
+
+
+@media (max-width: 768px){
+
+    .boton-menu{
+        display: block;
+
+    }
+
+    .nav-links{
+        position: fixed;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        padding: 1rem 0;
+        clip-path: circle(0px at 90% - 10%);
+        pointer-events: none;
+    }
+
+    .nav-links.active{
+        clip-path: circle(1000px at 90% - 10%);
+        pointer-events: all;
+        background-color: var(--rosita) ;
+    }
+
+    .nav-links li{
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 0,3s ease;
+
+    }
+
+    .nav-links.active li{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .nav-links li:nth-child(1){transition-delay: 0.1s;}
+    .nav-links li:nth-child(2){transition-delay: 0.2s;}
+    .nav-links li:nth-child(3){transition-delay: 0.3s;}
+    .nav-links li:nth-child(4){transition-delay: 0.4s;}
+
+    .contenedor-tarjetas{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+}

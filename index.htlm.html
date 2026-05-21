@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primera Página </title>
+    <link rel="stylesheet" href="CSS/estilos.css">
+
+    <!-- Favicon-->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <!-- Font Awesome icons (free version)-->
+    <script src="https://use.fontawesome.com/releases/v6.1.0/js/all.js" crossorigin="anonymous"></script>
+    <!-- Google fonts-->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
+
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <nav class="barra-menu">
+            <div class="contenedor-menu">
+                
+                <a href="#" class="logo">Mi Sitio</a>
+
+                <button class="boton-menu" id="menuBtn">
+                   ☰
+                </button>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#favoritos">Favoritos</a></li>
+                    <li><a href="#sobreMi">Sobre mi</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <div class="Info">
+            <h1 class="name"> Valentina Quan </h1>
+            <p class="contenido"> soy una niña de 16 años que toda su vida a estudiado en el centro educativo el valle, soy inteligente, estudiosa y responsable. Me gusta leer e ir a la playa </p>
+            <img class="avatar" src="Assets/Portafolio/avataaars.png" height="200cm" alt="">  
+            <h2 class="subtitulos"> Portafolio</h2>
+        <h2 class="subtitulos"> Acerca de mi</h2>
+        <h2 class="subtitulos"> Contacto</h2>
+        </div> 
+
+        <section class="tarjetas" id="favoritos">
+        <h1 class="titulo">Pasatiempos</h1>
+
+        <div class="divider-custom divider-light">
+            <div class="divider-custom-line"></div>
+            <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+            <div class="divider-custom-line"></div>
+        </div>
+            
+        <section class="contenedor_tarjetas">
+
+
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src="Assets/Portafolio/animales.webp" height="200cm" alt="">
+                <h3 class="titulo-tarjeta">ANIMALES</h3>
+                <p class="descripcion">tengo 3 perros, 1 tortuga y un conejo</p>
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src="Assets/Portafolio/pasatiempos.avif" height="200cm" alt="">
+                <h3 class="titulo-tarjeta">MIS PASATIEMPOS</h3>
+                <p class="descripcion"> me gusta mucho hacer danza aerea, ir a la playa y me gusta leer</p>
+            </div>
+            <div class="tarjeta">
+                    <img class="tarjeta-imagen" src="Assets/Portafolio/comida.png" height="200cm" alt="">
+                    <h3 class="titulo-tarjeta">COMIDA</h3>
+                    <p class="descripcion">me gusta mucho las pasta, en especial la sagna y pizza</p>
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src="Assets/Portafolio/color fav.avif" height="200cm" alt="">
+                <h3 class="titulo-tarjeta">COLORES</h3>
+                <p class="descripcion"> me gusta mucho el rosado y el blanco</p>
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src="Assets/Portafolio/deportes.jpg" height="200cm" alt="">
+                <h3 class="titulo-tarjeta">DEPORTES</h3>
+                <p class="descripcion"> el unico deporte que me facina es la danza aerea</p>
+            </div>
+            <div class="tarjeta">
+                <img class="tarjeta-imagen" src= "Assets/Portafolio/películass.avif"  height="200cm"alt="">
+                <h3 class="titulo-tarjeta">PELICULAS</h3>
+                <p class="descripcion">mis películas favoritas son Crepúsculo, La Sirenita, Los 100 y Eclipse</p>
+            </div>
+    </section>
+
+    <section class="sobre-mi" id="sobreMi">
+        <h1 class="titulo">Sobre mi</h1>
+
+        <div class="divider-custom divider-light">
+            <div class="divider-custom-line"></div>
+            <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+            <div class="divider-custom-line"></div>
+        </div>
+
+        <div class="dos-columnas">
+            <p class="columna">Durante los 16 curse bachillerato, ingresando a la universidad con 18 años. Actualmente he aprobado 15 cursos, entre estos Fundamentos de Construcción de Software, Matemáticas, Lógica de la Programación, Introducción a UML, Bases de Datos, Inglés, Programación Orientada a Objetos, Análisis de Requisitos del Sistema y Programación Avanzada.</p>
+            <p class="columna">Estoy por culminar este técnico y pienso continuar mis estudios en un área distinta, debido a que mis metas ahora son diferentes, de igual forma considero que lo aprendido durante estos 2 años me serán de gran ayuda en todo lo que decida realizar. </p>
+        </div>
+
+    </section>
+
+    <section class="contacto" id="contacto">
+        <h1 class="titulo">Contacto</h1>
+
+        <div class="divider-custom divider-light">
+            <div class="divider-custom-line"></div>
+            <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+            <div class="divider-custom-line"></div>
+        </div>
+
+        <div class="contenedor-formulario">
+
+            <form id="formulario" action="/enviar-datos" method="post">
+
+                <label class="etiqueta" for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+           
+                <label class="etiqueta" for="correo">Correo</label>
+                <input type="email" id="correo" name="correo" required>
+            
+                <label class="etiqueta" for="tel">Número de Teléfono</label>
+                <input type="tel" id="tel" name="tel" required>
+
+                <label class="etiqueta" for="mensaje">Mensaje</label>
+                <textarea name="mensaje" id="mensaje" cols="30" rows="10"></textarea>
+                 
+                
+                <button type="submit">Enviar</button>
+                <a href="mailto:ceduelvalleant@gmail.com" id="envioCorreo"></a>
+            </form>
+
+        </div>
+        
+    </section>
+
+    <footer>
+        <div class="ubicacion">
+            <h4>Ubicación</h4>
+            <p>Sacatepéquez
+                <br>Guatemala
+            </p>
+        </div>
+
+        <div class="Redes">
+            <h4>Redes Sociales</h4>
+            <a href="https://www.facebook.com">Facebook</a>
+        </div>
+    </footer>
+    
+
+    <script src="js/scripts.js"></script>
+
+
+    </main>
+</body>
+</html>
