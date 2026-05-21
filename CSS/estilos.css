@@ -1,15 +1,15 @@
 :root{
-    --rosa: #FC5CFF;
-    --rosita: #feacff;
+    --morado: #7e1b80;
+    --naranja: #ff8e15;
     --blanco: #FFFBFF;
-    --naranja: #eeb933;
+    --rosa: #ee3595;
 }
 
 body{
     margin: 0;
     font-family: "roboto", sans-serif ;
-    color: white;
-    background-color: var(--rosita);
+    color: var(--blanco);
+    background-color: var(--naranja);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -27,7 +27,7 @@ section{
 
 .encabezado{
     width: 100%;
-    background-color: var(--naranja);
+    background-color: var(--rosa);
     height: 60px;
     padding: 5px 0%; /* El primero indica arriba y abajo el segundo a los lados */
     display: flex;
@@ -43,12 +43,12 @@ nav {
     left: 0;
     box-sizing: border-box; /* Asegura el padding correcto */
     color: white;
-    box-shadow: 0 2px 10px var(--rosita);
+    box-shadow: 0 2px 10px var(--rosa);
 }
 
 .barra-menu{
     width: 100%;
-    background-color: var(--naranja);
+    background-color: var(--rosa);
     display: inline;
 }
 
@@ -60,8 +60,10 @@ nav {
 
 .Info{
 
-    background-image: url(https://plus.unsplash.com/premium_photo-1689518469262-6f9499412ef0?q=80&w=1145&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
-}
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20210420/pngtree-orange-and-purple-abstract-background-design-for-banner-business-image_632631.jpg);
+    background-size: cover; 
+}    
+
 
 .avatar{
     height: 200px;
@@ -70,7 +72,7 @@ nav {
 
 .tarjeta{
    
-    background-color: rgb(182, 73, 185);
+    background-color: var(--rosa) ;
     width: 300px;
     padding: 1cm;
     border-radius: 15px ;
@@ -88,7 +90,7 @@ nav {
 
  .contenedor_tarjetas{
     width: 100%;
-    background-color: rgb(255, 149, 239);
+    background-color: var(--naranja);
     display: grid;
     grid-template-columns: 1fr 1fr 1fr; 
     margin-top: 20px;
@@ -97,9 +99,10 @@ nav {
  }
 
  .sobre-mi h2{
-     background-image: url(https://plus.unsplash.com/premium_photo-1689518469262-6f9499412ef0?q=80&w=1145&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+     background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20210420/pngtree-orange-and-purple-abstract-background-design-for-banner-business-image_632631.jpg);
     margin-top: 20px;
-    margin-bottom: 0px;   
+    margin-bottom: 0px;
+    background-size: cover;   
  }
 
  .contenedor-menu{
@@ -124,7 +127,7 @@ nav {
     font-weight: 700; 
     color: white;
     padding: 0.8rem;
-    background-color: #bce5ab;
+    background-color:var(--blanco);
     border: none;
     border-radius: 0.5rem ;
     cursor: pointer; /* Cambia el cursor a la manito */
@@ -182,11 +185,11 @@ nav {
 }
 
 .tarjeta{
-    background-color:var(--rosita);
+    background-color:var(--morado);
     width: 380px;
     padding: 1cm;
     border-radius: 15px;
-    border: 1px solid var(--naranja);
+    border: 1px solid var(--rosa);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -199,8 +202,10 @@ nav {
 
 
 .sobre-mi{
-     background-image: url(https://plus.unsplash.com/premium_photo-1689518469262-6f9499412ef0?q=80&w=1145&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20210420/pngtree-orange-and-purple-abstract-background-design-for-banner-business-image_632631.jpg);
+        background-size: cover; 
 }
+
 
 .dos-columnas {
     padding: 0% 20%;
@@ -249,7 +254,7 @@ nav {
 }
 
 .contenedor-formulario{
-    background-color: var(--naranja);
+    background-color: var(--rosa);
     width: 50%;
     padding: 25px;
     border-radius: 20px;
@@ -314,4 +319,140 @@ nav {
     }
 
 
+/* --- ESTILOS DE LA VENTANA EMERGENTE (MODAL) --- */
+.modo {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.modo.show {
+    display: flex;
+    opacity: 1;
+}
+
+.contenido-tarjeta {
+    background-color: var(--rosa);
+    padding: 30px;
+    border: 2px solid var(--rosa);
+    width: 90%;
+    max-width: 450px;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    transform: scale(0.7);
+    transition: transform 0.3s ease;
+}
+
+.modo.show .contenido-tarjeta {
+    transform: scale(1);
+}
+
+.contenido-tarjeta img {
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.contenido-tarjeta h2 {
+    color: var(--rosa);
+    margin: 10px 0;
+}
+
+.contenido-tarjeta p {
+    line-height: 1.5;
+    color: #e9ecef;
+}
+
+.cerrar-modo {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.cerrar-modo:hover {
+    color: var(--rosa);
+}
+
+
+@media (max-width: 768px){
+
+    .boton-menu{
+        display: block;
+
+    }
+
+    .nav-links{
+        position: fixed;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        padding: 1rem 0;
+        clip-path: circle(0px at 90% - 10%);
+        pointer-events: none;
+        transition: all 0.4s ease;
+    }
+
+    .nav-links.active{
+        clip-path: circle(1000px at 90% - 10%);
+        pointer-events: all;
+        background-color: var(--morado) ;
+    }
+
+    .nav-links li{
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 0.3s ease;
+
+    }
+
+    .nav-links.active li{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .nav-links li:nth-child(1){transition-delay: 0.1s;}
+    .nav-links li:nth-child(2){transition-delay: 0.2s;}
+    .nav-links li:nth-child(3){transition-delay: 0.3s;}
+    .nav-links li:nth-child(4){transition-delay: 0.4s;}
+
+    .dos-columnas {
+        margin: 0 15px;
+        flex-direction: column;
+        padding: 0 20px;
+        gap: 20px;
+    }
+
+    .tres-columnas {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+    }
+    
+    .mapa-box {
+        max-width: 320px;
+        margin: 10px auto 0;
+    }
+
+ }
 }
