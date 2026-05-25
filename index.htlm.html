@@ -1,29 +1,29 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
+    
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Primera Página </title>
-    <link rel="stylesheet" href="CSS/estilos.css">
+    <link rel="stylesheet" href="estilo.css">
+    <title>La Torre</title>
 
     <!-- Favicon-->
-    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <link rel="icon" type="image/x-icon" href="Assets/la torre.jpg" />
     <!-- Font Awesome icons (free version)-->
     <script src="https://use.fontawesome.com/releases/v6.1.0/js/all.js" crossorigin="anonymous"></script>
     <!-- Google fonts-->
     <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
     <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
 
+
 </head>
-
-<body>
-
+<body> 
     <header class="encabezado">
         <nav class="barra-menu">
             <div class="contenedor-menu">
                 
-                <a href="#" class="logo">Tus Compras Online</a>
+                <a href="#" class="logo">Inicio</a>
 
                 <button class="boton-menu" id="menuBtn">
                    ☰
@@ -32,138 +32,104 @@
                 <ul class="nav-links" id="navLinks">
                     <li><a href="#inicio">Inicio</a></li>
                     <li><a href="#favoritos">Productos</a></li>
-                    <li><a href="#sobreMi">Sobre Nosotros</a></li>
+                    <li><a href="#sobreMi">Nuestra Historia</a></li>
                     <li><a href="#contacto">Contacto</a></li>
                 </ul>
             </div>
         </nav>
     </header>
+    
 
 
-    <main>
+    <section class="info" id="inicio">
+        <img src="Assets/la torre.jpg" alt="avatar">
+        <h1 class="titulo">La Torre</h1>
+        
+            <div class="divider-custom divider-light">
+                <div class="divider-custom-line"></div>
+                <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+                <div class="divider-custom-line"></div>
+            </div>
+        <p class="">Ya puedes realizar tus compras en linea. Aprovecha desde la comodidad de tu hogar.</p>
+    </section>
 
-        <div class="Info">
-            <h1 class="name"> La Torre </h1>
-            <p class="contenido"> Ya puedes hacer tus compras dede la comodidad de tu casa </p>
-            <img class="avatar" src="Assets/la torre.jpg" height="200cm" alt="">  
-        </div> 
-
-        <section class="tarjetas" id="Productos">
-        <h1 class="titulo">Productos</h1>
+    <section class="tarjetas" id="favoritos">
+        <h1 class="titulo">La Torre</h1>
 
         <div class="divider-custom divider-light">
             <div class="divider-custom-line"></div>
             <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
             <div class="divider-custom-line"></div>
         </div>
-            
-        <section class="contenedor_tarjetas">
 
+        <div class="contenedor-tarjetas">
 
-            <div class="tarjeta">
-                <img class="tarjeta-imagen" src="Assets/huevos.jpg" height="200cm" alt="">
-                <h3 class="titulo-tarjeta">Huevos</h3>
-                <p class="descripcion">Huevos frescos blancos</p>
+           <div class="tarjeta">
+                <img class="tarjeta-imagen" src="Assets/huevos.webp" height="200cm" alt="huevos">   
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src="Assets/leche.jpg" height="200cm" alt="">
-                <h3 class="titulo-tarjeta">Leche</h3>
-                <p class="descripcion">Leche deslactosada</p>
+                <img class="tarjeta-imagen" src="Assets/leche.webp" height="200cm" alt="leche">
             </div>
             <div class="tarjeta">
-                    <img class="tarjeta-imagen" src="Assets/queso amarillo.jpg" height="200cm" alt="">
-                    <h3 class="titulo-tarjeta">Queso Amarillo</h3>
-                    <p class="descripcion">Queso amarillo americano</p>
+                    <img class="tarjeta-imagen" src="Assets/doritos.webp" height="200cm" alt="doritos">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src="Assets/queso blanco.jpg" height="200cm" alt="">
-                <h3 class="titulo-tarjeta">Queso Blanco</h3>
-                <p class="descripcion">Rodajas de queso blanco</p>
+                <img class="tarjeta-imagen" src="Assets/carne.webp" height="200cm" alt="Carne">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src="Assets/tofu.jpg" height="200cm" alt="">
-                <h3 class="titulo-tarjeta">Tofu</h3>
-                <p class="descripcion">Tofu sin preservantes</p>
+                <img class="tarjeta-imagen" src="Assets/salmon.webp" height="200cm" alt="Salmón">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/jamon.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Jamon</h3>
-                <p class="descripcion">Jamon de pavo y cerdo</p>
+                <img class="tarjeta-imagen" src= "Assets/integral.webp"  height="200cm"alt="bimbo">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/carne.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Carne</h3>
-                <p class="descripcion">Filete de Viuda</p>
+                <img class="tarjeta-imagen" src= "Assets/oreo.webp"  height="200cm"alt="oreo">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/pescado.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Pescado</h3>
-                <p class="descripcion">Jamon de pavo y cerdo</p>
+                <img class="tarjeta-imagen" src= "Assets/coca.webp"  height="200cm"alt="Coca Cola">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/atun.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Atún</h3>
-                <p class="descripcion">Jamon de pavo y cerdo</p>
+                <img class="tarjeta-imagen" src= "Assets/coca 2.webp"  height="200cm"alt="Coca Cola + Fanta Naranja">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/papas.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Papas</h3>
-                <p class="descripcion">Jamon de pavo y cerdo</p>
+                <img class="tarjeta-imagen" src= "Assets/queso crema.webp"  height="200cm"alt="Queso Crema">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/cebolla.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Cebolla</h3>
-                <p class="descripcion">Jamon de pavo y cerdo</p>
+                <img class="tarjeta-imagen" src= "Assets/nutella.webp"  height="200cm"alt="nutella">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/ajo.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Ajo</h3>
-                <p class="descripcion">Jamon de pavo y cerdo</p>
+                <img class="tarjeta-imagen" src= "Assets/atun.webp"  height="200cm"alt="atun">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/fresas.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Fresas</h3>
-                <p class="descripcion">Jamon de pavo y cerdo</p>
+                <img class="tarjeta-imagen" src= "Assets/papel.webp"  height="200cm"alt="Papel">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/coco.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Coco</h3>
-                <p class="descripcion">Jamon de pavo y cerdo</p>
+                <img class="tarjeta-imagen" src= "Assets/shampu.webp"  height="200cm"alt="Shampu">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/pan.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Pan</h3>
-                <p class="descripcion">Jamon de pavo y cerdo</p>
+                <img class="tarjeta-imagen" src= "Assets/tinte.webp"  height="200cm"alt="Tinte">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/papel.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Papel</h3>
-                <p class="descripcion">Jamon de pavo y cerdo</p>
+                <img class="tarjeta-imagen" src= "Assets/tinte cafe.webp"  height="200cm"alt="Tinte Café">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/toallas.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Toallas</h3>
-                <p class="descripcion">Jamon de pavo y cerdo</p>
+                <img class="tarjeta-imagen" src= "Assets/juguetes.webp"  height="200cm"alt="Juguete">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/jabon.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Jabón</h3>
-                <p class="descripcion">Jamon de pavo y cerdo</p>
+                <img class="tarjeta-imagen" src= "Assets/concen.webp"  height="200cm"alt="Alimento de Perro">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/cloro.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Cloro</h3>
-                <p class="descripcion">Jamon de pavo y cerdo</p>
+                <img class="tarjeta-imagen" src= "Assets/sobre.webp"  height="200cm"alt="Sobre de alimento de perro">
             </div>
             <div class="tarjeta">
-                <img class="tarjeta-imagen" src= "Assets/dientes.jpg"  height="200cm"alt="">
-                <h3 class="titulo-tarjeta">Pasta de dientes </h3>
-                <p class="descripcion">Jamon de pavo y cerdo</p>
+                <img class="tarjeta-imagen" src= "Assets/gatito.webp"  height="200cm"alt="Alimento de Gato ">
             </div>
     </section>
 
+    </section>
+
     <section class="sobre-mi" id="sobreMi">
-        <h1 class="titulo">Sobre Nosotros</h1>
+        <h1 class="titulo">Nuestra Historia</h1>
 
         <div class="divider-custom divider-light">
             <div class="divider-custom-line"></div>
@@ -172,7 +138,7 @@
         </div>
 
         <div class="dos-columnas">
-            <p class="columna">Todo inició en 1950, con el gran sueño de don Ernesto Ruiz Sáenz de Tejada al comprar la Cremería París, ubicada originalmente en la 7.ª av. entre 1.ª y 2.ª calle zona 9, desde donde repartía sus productos en bicicleta todos los días. Por solicitud de sus clientes, don Ernesto empezó a ofrecer abarrotes y otros productos del campo. La Cremería evolucionó a una abarrotería de autoservicio, con una única caja registradora para agilizar la atención de sus clientes.</p>
+            <p class="columna"> Todo inició en 1950, con el gran sueño de don Ernesto Ruiz Sáenz de Tejada al comprar la Cremería París, ubicada originalmente en la 7.ª av. entre 1.ª y 2.ª calle zona 9, desde donde repartía sus productos en bicicleta todos los días. Por solicitud de sus clientes, don Ernesto empezó a ofrecer abarrotes y otros productos del campo. La Cremería evolucionó a una abarrotería de autoservicio, con una única caja registradora para agilizar la atención de sus clientes.</p>
             <p class="columna">Tras 5 años, don Neto y su esposa, doña Margarita Sinibaldi de Ruiz, ya alquilaban una casa muy cerca de su negocio, en donde con el consentimiento del dueño, construyó un local más grande y mejor surtido. Así nació el primer supermercado La Torre, nombrado así por estar ubicado al pie de la Torre del Reformador, en la zona 9 capitalina. Somos una cadena de supermercados 100% guatemalteca fundada en 1950, con 112 supermercados en toda la república.</p>
         </div>
 
@@ -212,7 +178,6 @@
         
     </section>
 
-
     <footer class="contenedor-footer">
         <div class="tres-columnas">
             <div class="columna-ubicacion">
@@ -223,13 +188,15 @@
             </div>
         </div>
 
+            
+
             <div class="columna-otros">
 
                 <div class="filas-footer">
-                    <h3>Centro Educativo El Valle</h3>
-                    <h3 >Redes Sociales</h3>
+                    <h3>La Torre</h3>
+                    <h3 >Encuentranos en Redes Sociales</h3>
                     <div class="contenedor-sociales">
-                        <a href="https://www.facebook.com">Facebook</a>
+                        <a href="https://www.facebook.com/supermercadoslatorre" target="_blank" class="icono-social facebook">
                             <i class="fa-brands fa-facebook-f"></i>
                         </a>
 
@@ -243,13 +210,12 @@
             </div>
         </div>
     </footer>
-    
 
-    
-    
+
     <div id="modoTarjeta" class="modo">
         <div class="contenido-tarjeta">
-            
+            <button class="cerrar-modo" id="cerrarModo">&times;</button>
+            <img id="modoImg" src="" alt="Pasatiempo">
             <h2 id="modoTitulo"></h2>
             <div class="divider-custom divider-light">
                 <div class="divider-custom-line"></div>
@@ -259,10 +225,9 @@
             <p id="modoDescripcion"></p>
         </div>
     </div>
+    
 
     <script src="js/scripts.js"></script>
 
-
-    </main>
 </body>
 </html>
